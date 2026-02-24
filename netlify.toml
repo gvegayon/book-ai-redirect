@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "https://book-ai.ggv.cl/*"
+  to = "https://book-ai.ggvy.cl/:splat"
+  status = 301
+  force = true
